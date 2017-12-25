@@ -1,5 +1,5 @@
 # iQPuzzle
-iQPuzzle is a diverting I.Q. challenging pentomino puzzle. Pentominos are used as puzzle pieces and 195 different board shapes are available, which have to be filled with them.
+iQPuzzle is a diverting I.Q. challenging pentomino puzzle. Pentominos are used as puzzle pieces and more than 300 different board shapes are available, which have to be filled with them.
 
 ## Installation
 * Ubuntu PPA: https://launchpad.net/~elthoro/+archive/iqpuzzle
