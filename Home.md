@@ -17,6 +17,7 @@ GridSize=25
 BGColor="#EEEEEE"
 PossibleSolutions=106
 NotAllPiecesNeeded=true
+Freestyle=false
 
 [Board]
 Polygon="0,0 | 9,0 | 9,9 | 0,9 | 0,0"
@@ -53,6 +54,7 @@ Explanation of the different file sections:
 | BGColor | Background color around the board as hex value (default: "#EEEEEE") |
 | PossibleSolutions | Optional, if known: Number of possible solutions |
 | NotAllPiecesNeeded | Optional, `true` or `false`, depending if all pieces are needed for the solution or not (default: `false`) |
+| Freestyle | Optional, `true` or `false`. Dis-/enable free puzzling mode - neither counting moves nor checking if puzzle is solved (default: `false`) |
 
 | Board |    |
 | --- | --- |
