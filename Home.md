@@ -6,7 +6,7 @@ iQPuzzle is a diverting I.Q. challenging pentomino puzzle. Pentominos are used a
 * Builds for Arch, Cent OS, Debian, Fedora, openSUSE: http://software.opensuse.org/download.html?project=home%3AElThoro&package=iqpuzzle
 * Build for OS/2: http://www.ecsoft2.org/iqpuzzle
 * Gentoo ebuild: https://github.com/ElTh0r0/iqpuzzle/tree/packaging/ebuild
-* Build for Windows: https://github.com/ElTh0r0/iqpuzzle/releases
+* Build for Windows, macOS (untested), AppImage: https://github.com/ElTh0r0/iqpuzzle/releases
 
 ## Create your own level
 Own puzzle levels can be created as a text file stored with **.conf** file extension. Afterwards they can be loaded via _"Game -> New game"_. As an example, the following parts belonging to level **pento_T.conf**:
