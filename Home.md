@@ -2,7 +2,7 @@
 iQPuzzle is a diverting I.Q. challenging pentomino puzzle. Pentominos are used as puzzle pieces and more than 300 different board shapes are available, which have to be filled with them.
 
 ## Downloads
-* [Build for Windows, macOS (untested) or AppImage](https://github.com/ElTh0r0/iqpuzzle/releases/latest)
+* [Build for Windows, macOS (untested), ReactOS or AppImage](https://github.com/ElTh0r0/iqpuzzle/releases/latest)
 * [Ubuntu PPA](https://launchpad.net/~elthoro/+archive/iqpuzzle)
 * [Builds for Arch, Cent OS, Debian, Fedora, openSUSE](http://software.opensuse.org/download.html?project=home%3AElThoro&package=iqpuzzle)
 * [Build for Mageia Cauldron](https://madb.mageia.org/package/show/name/iqpuzzle/release/cauldron/application/0)
