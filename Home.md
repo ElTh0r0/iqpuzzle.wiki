@@ -20,7 +20,7 @@ New translations and corrections are highly welcome! You can either fork the sou
 ## Create your own level
 Feel free to create a pull request [on GitHub](https://github.com/ElTh0r0/iqpuzzle) and your level might be included in the next release!
 
-Own puzzle levels can be created as a text file stored with **.conf** file extension. Afterwards they can be loaded via _"Game -> New game"_. As an example, the following parts belonging to level **pento_T.conf**:
+Own puzzle levels can be created as a text file stored with **.conf** file extension. Afterwards they can be loaded via _"Game -> Choose new game -> Open own board..."_. As an example, the following parts belonging to level **pento_T.conf**:
 
 ```ini
 [General]
