@@ -94,9 +94,9 @@ Puzzle pieces / barriers numbered from  1 to N:
 ### Coordinate system
 The top left corner of the board defines the origin of the coordinate system used. Points are defined as `“x, y”` (the x-axis is horizontal to the right and the y-axis is vertical downwards). Negative values can be used for the start positions of the pieces.
 
-![graticule](https://github.com/user-attachments/assets/b13689ca-cc40-4787-841f-ae3a0c11a6da)
+![graticule](https://codeberg.org/ElTh0r0/iqpuzzle/raw/branch/pages/img/graticule.png)
 
 ### Polygon
 The board, pieces and barriers are all defined as (orthogonal) polygons. The shape is defined by a list of all the corners. Care must be taken to ensure that the polygon is 'closed', meaning that the first and last corners must be identical. The coordinates are separated by a vertical bar | (the “pipe” character, accessible via the `Shift + \` key combination on an English keyboard), and the complete list is terminated by quotation marks. For example, the list  `"0,0 \| 3,0 \| 3,1 \| 1,1 \| 1,3 \| 0,3 \| 0,0"` can be seen on the picture below. 
 
-![example_shape](https://github.com/user-attachments/assets/a40e302c-80c7-4730-8bec-63350a95f458)
+![example_shape](https://codeberg.org/ElTh0r0/iqpuzzle/raw/branch/pages/img/example_shape.png)
