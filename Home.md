@@ -66,7 +66,7 @@ Explanation of the different sections of the file:
 | General |   |
 | --- | --- |
 | GridSize | Decimal scale factor (default: `25`). This parameter defines the size of a board field in pixels. |
-| BGColor | Background color around the board as hex value (default: `"#EEEEEE") |
+| BGColor | Background color around the board as hex value (default: `"#EEEEEE"`) |
 | PossibleSolutions | Optional, if known: Number of possible solutions |
 | NotAllPiecesNeeded | Optional, `true` or `false`, depending if all pieces are needed for the solution or not (default: `false`) |
 | Freestyle | Optional, `true` or `false`. Dis-/enable free puzzling mode - neither counting moves nor checking if puzzle is solved (default: `false`) |
@@ -82,10 +82,10 @@ Puzzle pieces / barriers numbered from  1 to N:
 
 | BlockN / BarrierN |   |
 | --- | --- |
-| Polygon | Shape of a puzzle piece/barrier as orthogonal polygon; e.g.: `"0,0 \| 3,0 \| 3,1 \| 1,1 \| 1,3 \| 0,3 \| 0,0" |
+| Polygon | Shape of a puzzle piece/barrier as orthogonal polygon; e.g.: `"0,0 \| 3,0 \| 3,1 \| 1,1 \| 1,3 \| 0,3 \| 0,0"` |
 | Color | Color of piece/barrier as hex value |
 | BorderColor | Border color as hex value |
-| StartPos | Position `"x, y" at game start (see below information about the coordinate system). Reference point is the top left corner of the piece. |
+| StartPos | Position `"x, y"` at game start (see below information about the coordinate system). Reference point is the top left corner of the piece. |
 
 | Comments |   |
 | --- | --- |
@@ -97,6 +97,6 @@ The top left corner of the board defines the origin of the coordinate system use
 ![graticule](https://github.com/user-attachments/assets/b13689ca-cc40-4787-841f-ae3a0c11a6da)
 
 ### Polygon
-The board, pieces and barriers are all defined as (orthogonal) polygons. The shape is defined by a list of all the corners. Care must be taken to ensure that the polygon is 'closed', meaning that the first and last corners must be identical. The coordinates are separated by a vertical bar | (the “pipe” character, accessible via the `Shift + \\` key combination on an English keyboard), and the complete list is terminated by quotation marks. For example, the list  `0,0 \| 3,0 \| 3,1 \| 1,1 \| 1,3 \| 0,3 \| 0,0 can be seen on the picture below. 
+The board, pieces and barriers are all defined as (orthogonal) polygons. The shape is defined by a list of all the corners. Care must be taken to ensure that the polygon is 'closed', meaning that the first and last corners must be identical. The coordinates are separated by a vertical bar | (the “pipe” character, accessible via the `Shift + \` key combination on an English keyboard), and the complete list is terminated by quotation marks. For example, the list  `"0,0 \| 3,0 \| 3,1 \| 1,1 \| 1,3 \| 0,3 \| 0,0"` can be seen on the picture below. 
 
 ![example_shape](https://github.com/user-attachments/assets/a40e302c-80c7-4730-8bec-63350a95f458)
